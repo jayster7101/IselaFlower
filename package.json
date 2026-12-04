@@ -1,0 +1,9 @@
+{
+  "name": "isela-flower",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An animated bouquet of lilies for Isela",
+  "scripts": {
+    "dev": "python3 dev.py"
+  }
+}
